@@ -1,41 +1,64 @@
 # Privacy Policy – Plumber
 
-Last updated: 13 August 2026
+Last updated: 15 August 2026
 
 ## Introduction
 
-Plumber is a browser extension designed to add functionality to specific intranet pages and improve the user experience within those environments.
+Plumber is a browser extension designed to enhance the functionality and usability of specific authorised intranet websites.
 
-We take privacy seriously. This Privacy Policy explains how Plumber handles information and what data is processed when using the extension.
+This Privacy Policy explains what information Plumber may access, how that information is processed, how it is stored, and whether it is shared with any other parties.
 
-## Data Collection
+## Information Accessed and Processed
 
-Plumber does not collect personal data.
+To provide its functionality, Plumber may access and process information displayed within supported intranet websites.
 
-The extension does not:
+Depending on the feature being used, this may include:
 
-- collect personal information;
-- track browsing activity;
-- monitor user behavior;
-- create user profiles;
-- sell or share data;
-- transmit usage statistics to external services.
+- page content visible to the user;
+- text entered by the user into supported intranet applications;
+- issue numbers, ticket numbers, identifiers, references, status information, and other business-related information displayed on supported pages;
+- extension configuration and user preference settings.
 
-## Local Storage Only
+Plumber accesses this information solely to provide functionality requested by the user.
 
-Any data used by Plumber is stored and processed locally within the user's browser.
+All processing takes place locally within the user's browser.
+
+## Storage of Information
+
+Plumber stores information only within the user's browser using browser-provided storage mechanisms.
 
 This may include:
 
-- user preferences;
 - extension settings;
+- user preferences;
 - feature configuration;
 - notification preferences;
 - temporary operational data required for the extension to function.
 
-All such data remains on the user's device and is never transmitted to servers operated by Plumber.
+All such information remains on the user's device.
 
-## No Third-Party Sharing
+No information is stored on servers operated by the developer.
+
+## No External Transmission
+
+Plumber does not transmit, upload, synchronise, transfer, or otherwise send information to external servers.
+
+Information processed by the extension is not transmitted to:
+
+- the developer;
+- cloud services;
+- analytics platforms;
+- advertisers;
+- marketing services;
+- data brokers;
+- social media platforms;
+- any other third party.
+
+All information remains on the user's device.
+
+## Sharing of Information
+
+Plumber does not sell, share, transfer, disclose, lease, licence, or otherwise provide information to third parties.
 
 Plumber does not share information with:
 
@@ -46,15 +69,15 @@ Plumber does not share information with:
 - data brokers;
 - any other third parties.
 
-Data is never sold, transferred, leased, or otherwise made available to external organizations.
+Data is never sold, transferred, leased, or otherwise made available to external organisations.
 
 ## Limited Website Access
 
-Plumber only operates on a limited set of authorized intranet websites for which the extension has been specifically developed.
+Plumber only operates on a limited set of authorised intranet websites for which the extension has been specifically developed.
 
 Access to these websites is required solely to provide functionality directly within those pages and to improve the user experience.
 
-Plumber does not monitor, inspect, or collect information from websites outside the configured intranet environment.
+Plumber does not operate on unrelated websites and does not monitor browsing activity outside supported intranet environments.
 
 ## Actions Performed on Behalf of the User
 
@@ -63,10 +86,10 @@ Certain features of Plumber may perform actions on behalf of the user within sup
 These actions are only performed:
 
 - after explicit user interaction;
-- with the user's knowledge and consent;
-- using the permissions already available to that user within the target system.
+- with the user's knowledge;
+- using permissions already available to that user within the target system.
 
-Plumber does not perform unauthorized background actions or automated transactions without user involvement.
+Plumber does not perform unauthorised background actions, transactions, or modifications without user involvement.
 
 ## Browser Notifications
 
@@ -80,7 +103,13 @@ Notification functionality can be enabled or disabled by the user.
 
 Plumber does not use cookies.
 
-The extension does not create, store, or read cookies for advertising, analytics, tracking, or profiling purposes.
+The extension does not create, store, or read cookies for:
+
+- advertising;
+- analytics;
+- tracking;
+- profiling;
+- marketing purposes.
 
 ## Analytics and Telemetry
 
@@ -88,16 +117,26 @@ Plumber does not use:
 
 - Google Analytics;
 - telemetry platforms;
-- behavioral analytics tools;
+- behavioural analytics tools;
 - tracking technologies;
 - advertising services;
 - usage monitoring services.
 
 No usage statistics are collected or transmitted.
 
+## Data Retention
+
+Any information stored by Plumber remains on the user's device until:
+
+- the information is manually removed by the user;
+- extension settings are reset;
+- the extension is uninstalled.
+
+No copies of user information are stored on developer-controlled servers.
+
 ## Data Security
 
-Because all data remains within the user's browser, users retain control over their information.
+Because all data remains within the user's browser, users retain direct control over their information.
 
 Plumber does not maintain external databases containing user data and does not operate services that store user information.
 
@@ -128,10 +167,11 @@ Email: Jordi.Bauw@centric.eu
 
 Plumber:
 
-- stores data only in the local browser;
+- processes information locally within the browser;
+- stores configuration and user preferences locally;
+- does not transmit information to external servers;
 - uses no cookies;
 - uses no analytics or telemetry;
-- shares no data with third parties;
-- only operates on authorized intranet websites;
-- performs actions only with user interaction and consent;
-- processes all information locally to enhance the intranet experience.
+- shares no information with third parties;
+- only operates on authorised intranet websites;
+- performs actions only with user interaction and consent.
