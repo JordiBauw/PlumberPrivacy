@@ -14,15 +14,40 @@ To provide its functionality, Plumber may access and process information display
 
 Depending on the feature being used, this may include:
 
-- page content visible to the user;
-- text entered by the user into supported intranet applications;
-- issue numbers, ticket numbers, identifiers, references, status information, and other business-related information displayed on supported pages;
-- extension configuration and user preference settings.
+### Personally Identifiable Information
 
-Plumber accesses this information solely to provide functionality requested by the user.
+Plumber may access user names or account names that are displayed within supported intranet systems.
+
+This information is used solely to provide user-requested features, such as monitoring functionality, user-specific settings, and user-related actions within supported intranet environments.
+
+This information is processed locally within the user's browser and is not transmitted to external servers.
+
+### Authentication Information
+
+Plumber may optionally store user-provided authentication information required to automatically sign in to supported intranet systems.
+
+Use of this functionality is entirely optional and controlled by the user.
+
+Authentication information is stored locally within the user's browser and is never transmitted to servers operated by the developer or shared with third parties.
+
+### Website Content
+
+Plumber may access, modify, and process content displayed on supported intranet websites.
+
+This may include:
+
+- text displayed on web pages;
+- issue numbers and ticket references;
+- hyperlinks;
+- status information;
+- business-related information visible to the user;
+- page elements required for extension functionality.
+
+Website content is accessed solely to provide functionality requested by the user and to enhance the user experience within supported intranet applications.
 
 All processing takes place locally within the user's browser.
 
+No website content is transmitted to external servers, analytics platforms, advertisers, or other third parties.
 ## Storage of Information
 
 Plumber stores information only within the user's browser using browser-provided storage mechanisms.
