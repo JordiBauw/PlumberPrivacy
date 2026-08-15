@@ -192,7 +192,9 @@ Email: Jordi.Bauw@centric.eu
 
 Plumber:
 
-- processes information locally within the browser;
+- processes website content locally within the browser;
+- may access user names displayed within supported intranet systems;
+- may optionally store user-provided authentication information locally;
 - stores configuration and user preferences locally;
 - does not transmit information to external servers;
 - uses no cookies;
